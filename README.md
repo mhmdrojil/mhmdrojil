@@ -57,17 +57,17 @@ packages/
 ## 📊 GitHub Stats
 
 <!-- STATS:START -->
-**Repos** 18 · **Public** 12 · **Private** 6 · **Stars** 0 · **Forks** 0 · **Followers** 2 · **Following** 1 · **Commits** 2,471
+**Repos** 18 · **Public** 12 · **Private** 6 · **Stars** 0 · **Forks** 0 · **Followers** 2 · **Following** 1 · **Commits** 2,491
 
-_Updated 2026-12-07 05:52 UTC_
+_Updated 2026-12-08 09:33 UTC_
 
 ### Languages
 ```
-TypeScript     ████████████████░░  89.7%
-Kotlin         █░░░░░░░░░░░░░░░░░   5.3%
-C++            █░░░░░░░░░░░░░░░░░   3.6%
+TypeScript     ████████████████░░  90.3%
+Kotlin         █░░░░░░░░░░░░░░░░░   4.9%
+C++            █░░░░░░░░░░░░░░░░░   3.4%
 Astro          █░░░░░░░░░░░░░░░░░   1.1%
-Python         █░░░░░░░░░░░░░░░░░   0.1%
+Dart           █░░░░░░░░░░░░░░░░░   0.2%
 ```
 <!-- STATS:END -->
 
